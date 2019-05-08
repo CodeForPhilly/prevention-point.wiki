@@ -4,6 +4,7 @@ There are several levels at which our work is being of organized and tracked. We
 * **Link**: https://github.com/CodeForPhilly/prevention-point/issues
 * **Description**: Issues are tasks that can be accomplished by an individual contributing to the project. Multiple Issues make up a Milestone
     * Issues are akin to stories or tasks for those used to working with agile development methods or other project management platforms, such as JIRA
+    * Every issue will have 2 tags: 1 tag for it's corresponding Milestone, and 1 tag for the team's owner (see more details below)
 ### Milestones: 
 * **Link**: https://github.com/CodeForPhilly/prevention-point/milestones
 * **Description**: Milestones are made of multiple Issues and represent individual components of the overall Prevention Point System. Once complete, that component should be fully functional. Each Milestone has a corresponding tag, which can be viewed in the Project Board.  For example, there is a Milestone for the Login Page, as well as a pink tag called "login page" ([check it out here!](https://github.com/CodeForPhilly/prevention-point/milestone/1))
