@@ -19,4 +19,4 @@
         * Do they need to note when a participant has been called up (but not yet seen)?
         * Do they need to note when a participant has been seen?  If so, does that data need to be tied to their record?
     * How does a participant get taken off of the wait list?
-    * How are appointments added to the list? Can users look ahead to future dates to see what appointments are scheduled?
+    * How are STEP appointments added to the list? Can users look ahead to future dates to see what appointments are scheduled?
