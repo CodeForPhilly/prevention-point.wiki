@@ -41,7 +41,7 @@ A single program where Prevention Point can input participant information, manag
   * If called, but not seen user should retain their spot in the queue
   * Ability to prioritize participants based on urgency level
     * Scale TBD
-* For STEP program ONLY - participants can have scheduled appointments
+* **For STEP program ONLY** - participants can have scheduled appointments
   * Ability to see scheduled appointments for each day
   * Ability to easily port scheduled appointments into the queue for that day
 * Provider Data Ingestion
