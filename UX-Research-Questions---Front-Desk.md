@@ -8,7 +8,7 @@
     * From what pages do they need to be able to initiate a new participant entry? Is it just the "no results" page?
     * If a participant is already in the system, how do they get added to the wait list?
 * **Data Entry:** New Participant Entry form
-    * Is there any other data fields we need to account for?
+    * Are there any other data fields we need to account for?
     * Does the system need to be able to detect duplicate entries? If so, what are the fields that identify a duplicate? Is it just UID? Is it the combination of Name, and UID?
 * **Waitlist Management**
     * Do they need to manage who goes next?
