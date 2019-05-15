@@ -1,9 +1,10 @@
 ## Front Desk Employee (FDE) Workflows:
-* **Landing:** What do Front Desk Employees need to see after they login?
-    * Should they land on the search page?
-    * Should the search bar appear on the same page as the wait list?
+* **Landing:** 
+    * What do Front Desk Employees need to see after they login?
+        * Should they land on the search page?
 * **Check-in:** 
-    * What do Front Desk Employees do to enter a register a participant into the system?
+    * From what parts of the system should users be able to search? Should the search bar appear on the same page as the wait list?
+    * What do Front Desk Employees do to register a participant into the system?
         * Do they understand they need to search first?
     * From what pages do they need to be able to initiate a new participant entry? Is it just the "no results" page?
     * If a participant is already in the system, how do they get added to the wait list?
