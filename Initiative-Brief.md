@@ -11,8 +11,8 @@ Prevention Point provides services to promote health, empowerment and safety for
   * Raising funds requires setting, measuring, and achieving goals. Prevention point’s data is so scattered, they are unable to effectively measure their performance, thus making it difficult to attain funding 
 
 ## Why?
-Program has never had enough infrastructure and financial ability to hire someone to build or maintain such a system
-Program funding is silo-ed, negating initiative for building one system
+* Program has never had enough infrastructure and financial ability to hire someone to build or maintain such a system
+* Program funding is silo-ed, negating initiative for building one system
 
 # Why Code Philly?  Why Now?
 Code Philly has a group of talented software professional who are willing to volunteer their time to make a difference in the community.  This alleviates the stress of funding an internal software team
