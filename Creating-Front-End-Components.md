@@ -1,4 +1,4 @@
-This document is outlining the process of creating a react component and hooking it up to the backend.  The front end is comprised of React components, some of which are used many times throughout the app, for example the navigation bar up top that is generally on each url.  Each component will have a corresponding store file for storing state information, api file for making api requests, and probably their own styles as well.  For this instruction set I will using the Participant Component
+This document is outlining the process of creating a React component and hooking it up to the backend.  The front end is comprised of React components, some of which are used many times throughout the app, for example the navigation bar up top is a component that is generally on each url.  Each component will have a corresponding store file for storing state information, api file for making api requests, and probably their own styles as well.  For these instructions, I will be using the Participant Component
 
 ## Step one -  Create the Component
 
