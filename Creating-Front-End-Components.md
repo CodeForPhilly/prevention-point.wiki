@@ -117,7 +117,30 @@ I also would suggest using Postman, its a helpful tool for creating the API requ
 
 ## Step Six - Routing to the right URLs
 The next step is getting the components on the right urls of the App.  Now that we have the store and api up and running, lets display our component.  The `src/routes` folder is where we will do this work.  In the index.js file we can add our private route to the Router like so: 
+```import React from "react"
+import Navbar from "../components/Navbar"
+import LoginForm from "../components/LoginForm"
+import ParticipantSearch from "../components/ParticipantSearch"
+import Participants from "../components/Participant"
+import { BrowserRouter as Router, Route } from "react-router-dom"
+import PrivateRoute from "../routes/PrivateRoute"
 
+const Routes = () => {
+  return (
+    <Router>
+      <Navbar />
+      <PrivateRoute exact path="/" component={ParticipantSearch} />
+      <PrivateRoute exact path="/participants" component={Participants} />
+      <Route path="/login" component={LoginForm} />
+    </Router>
+  )
+}
+
+export default Routes
+```
+We added the line:
+`<PrivateRoute exact path="/participants" component={Participants} />`
+we marked it as a private route since it displays data that a user with credentials needs access to.  If you look at the PrivateRoute.js file, you will see what I mean, it takes you back to the login screen if not authenticated.  Now if you go to your browser and go to the `/participants` url you should see your component.
 
 ## Step Seven - Styling and Displaying your Data
 Then style and display the data.
