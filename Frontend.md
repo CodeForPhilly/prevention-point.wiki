@@ -27,4 +27,4 @@ For authentication of all our requests we are using the [JSON Web Token](https:/
 Another important package we are using is [React Router](https://reacttraining.com/react-router/).  We use React Router to configure our routes, ie hooking up our urls to their corresponding React components.  Routes can be found in the `src/routes` directory.
 
 ## Material-UI
-We are using [Material-UI](https://material-ui.com/) for the designs and styles of our front end components.
+[Material-UI](https://material-ui.com/) provides pre made and pre styled highly reusable react components for things like input boxes, buttons, nav bars, etc.  This is why we chose to use it.  Adding these components to our react components will help us style our urls more quickly.
