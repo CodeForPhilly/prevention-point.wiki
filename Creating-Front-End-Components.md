@@ -116,7 +116,8 @@ If you uncomment the var store line, you can now use `store` in your browser's d
 I also would suggest using Postman, its a helpful tool for creating the API requests without having to worry about all this other stuff first.
 
 ## Step Six - Routing to the right URLs
-The next step is getting the components on the right urls of the App.
+The next step is getting the components on the right urls of the App.  Now that we have the store and api up and running, lets display our component.  The `src/routes` folder is where we will do this work.  In the index.js file we can add our private route to the Router like so: 
+
 
 ## Step Seven - Styling and Displaying your Data
 Then style and display the data.
