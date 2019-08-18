@@ -2,7 +2,7 @@ This document is outlining the process of creating a react component and hooking
 
 ## Step one -  Create the Component
 
-`import React, { useContext } from "react"
+```import React, { useContext } from "react"
 import { participantStoreContext } from "../stores/ParticipantStore"
 import { observer } from "mobx-react-lite"
 
@@ -19,7 +19,7 @@ const Participants = observer(() => {
 })
 
 export default Participants
-`
+```
 
 Here is a straightforward component called Participants.  There is not much to it, all it does is return a list of participants to the dom.  Theres no styling here, that part is not particularly relevant to this set of instruction.  The things of note here are that it is importing the `participantStoreContext` from the file `../stores/ParticipantStore`
 
