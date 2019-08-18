@@ -105,7 +105,7 @@ export class RootStore {
 
 export const rootStoreContext = createContext(new RootStore())
 ```
-now that we have added our participant store.  The root store is provided to the App so that all of our stores are now usable on the DOM.
+now that we have added our participant store.  The root store is already provided to the App, so all of our stores in the Root Store, are automatically usable on the DOM.
 
 ## Step Five - testing
 Testing is not really needed, although I think its a good idea to see if you are actually on the right track here.  You may have noticed in the Participants Store the 2 lines that say this:
