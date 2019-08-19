@@ -6,7 +6,7 @@ This document is outlining the process of creating a React component and hooking
 import { participantStoreContext } from "../stores/ParticipantStore"
 import { observer } from "mobx-react-lite"
 
-const Participants = observer(() => {
+const Participants = () => {
   const participants = useContext(participantStoreContext)
 
   return (
