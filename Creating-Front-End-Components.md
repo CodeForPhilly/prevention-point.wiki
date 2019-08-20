@@ -1,4 +1,4 @@
-This document is outlining the process of creating a React component and hooking it up to the backend.  The front end is comprised of React components, some of which are used many times throughout the app, for example the navigation bar up top is a component that is generally on each url.  Each component will have a corresponding store file for storing state information, api file for making api requests, and probably their own styles as well.  For these instructions, I will be using the Participant Component
+This document is outlining the process of creating a React component and hooking it up to the backend.  The front end is comprised of React components, some of which are used many times throughout the app, for example the navigation bar up top is a component that is generally on each url.  Each component will have a corresponding store file for storing state information, api file for making api requests, and probably their own styles as well.  For these instructions, I will be using the Participant Component.
 
 ## Step one -  Create the Component
 
@@ -20,11 +20,14 @@ const Participants = () => {
 
 export default Participants
 ```
+Here is a React **simple component** (i.e. a React component thats a function as opposed to a class) that I called Participants.  It uses React's [Context API](https://reactjs.org/docs/context.html).  The Context API is helpful in passing data around thru many nested components without having to explicitly set the props value all over the place.  in creating simple CRUD (create, read, update, and delete) functionality, which is helpful for interacting with our database.  This is done with the `participantStoreContext` from the file `../stores/ParticipantStore`.  
 
-Here is a straightforward component called Participants.  There is not much to it, all it does is return a list of participants to the dom.  Theres no styling here, that part is not particularly relevant to this set of instruction.  The things of note here are that it is importing the `participantStoreContext` from the file `../stores/ParticipantStore`
+It also brings with it the use of [React hooks](https://www.taniarascia.com/crud-app-in-react-with-hooks/).  Simply put hooks expose some additional functionality to our simple component and simplify what we want to do:   
 
-## Step Two -  Create the Store
-The ParticipantStore file looks something like this:
+## Step Two -  Create State
+Does your compoent have **state**?  A way to answer this question is to ask if your component has mutable/changable data on it, or does your component have a need to interact with the database?  If not, you can skip to step 6, which is adding your component to the router.  If so, you will need to add a place to store that data.  For that, we use the concept of `stores`.  Here is an example of what needs to be done with stateful components:
+
+The `ParticipantStore` file looks something like this:
 ```import { observable, action, flow } from "mobx"
 import { createContext } from "react"
 import participantApi from "../api/participantApi"
@@ -43,7 +46,6 @@ export class ParticipantStore {
   getParticipants = flow(function*() {
     try {
       const data = yield participantApi.getParticipants()
-      console.log(data);
       if (data) {
         data.forEach((datum, index) => {
           this.setParticipant(datum, index)
@@ -60,7 +62,11 @@ export class ParticipantStore {
 
 export const ParticipantStoreContext = createContext(new ParticipantStore())
 ```
-So, I created a getParticipants request that hits the endpoint in the participantApi file, which I imported.
+Because I know that the `Participants` component will have mutable data in it, I started by importing some bits of Mobx that I will need to easily handle changes to state.  
+
+Because I also know that the participant data could potentially be used by other components, I also import `createContext` from React.  The [Context API](https://reactjs.org/docs/context.html) of React is useful in that it allows us to share state across multiple components without techniques like lifting state up or prop-drilling.  It is using [React Hooks](https://reactjs.org/docs/hooks-overview.html#state-hook) to do so.  Hooks provide an easy way to pass data around our application ([here](https://medium.com/@dan_abramov/making-sense-of-react-hooks-fdbde8803889) is a link I found helpful about why hooks were added to React).  
+
+Because I also know that I need to connect to the backend database, I imported an api file that I create in step 3.
 
 ### Step Three - Create the API File
 Heres the ParticipantAPI file:
