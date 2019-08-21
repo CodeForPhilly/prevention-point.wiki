@@ -94,7 +94,7 @@ let participantStore = (window.participantStore = new ParticipantStore())
 export default participantStore
 
 ```
-Because I know that the `Participants` component will have mutable data in it, I started by importing some bits of Mobx that I will need to easily handle changes to state.  And because I also know that I need to connect to the backend database, I imported an api file that I create in step 3.
+Because I know that the `Participants` component will have mutable data in it, I started by importing some bits of Mobx that I will need to easily handle changes to state.  And because I also know that I need to connect to the backend database, I imported an api file that I create in step 3.  **Will add more documentation here explaining this**
 
 ### Step Three - Create the API File
 Heres the ParticipantAPI file:
@@ -129,12 +129,12 @@ All it is doing right now is creating a request to get all the participants from
 The last real step to get things up and running is adding your new store to the RootStore so that it can be actually used on the DOM.  RootStore looks like this:
 ```import { createContext } from "react"
 import { AuthStore } from "./AuthStore"
-import { ParticipantStore } from "./ParticipantStore"
+import { participantStore } from "./ParticipantStore"
 
 export class RootStore {
   // If creating a new store dont forget to add it here.
   authStore = new AuthStore(this)
-  participantStore = new ParticipantStore(this)
+  participantStore = participantStore
 }
 
 export const rootStoreContext = createContext(new RootStore())
