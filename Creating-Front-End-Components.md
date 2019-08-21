@@ -43,16 +43,16 @@ Here is a React **class component** that I called Participants.  Things of note:
 Does your compoent have **state**?  A way to answer this question is to ask if your component has mutable/changable data on it, or does your component have a need to interact with the database?  If not, you can skip to step 6, which is adding your component to the router.  If so, you will need to add a place to store that data.  For that, we use the concept of `stores`.  Here is an example of what needs to be done with stateful components:
 
 The `ParticipantStore` file looks something like this:
-```import { observable, action, flow } from "mobx"
-import { createContext } from "react"
+```import { observable, action, flow, toJS } from "mobx"
 import participantApi from "../api/participantApi"
 
-export class ParticipantStore {
+class ParticipantStore {
   constructor(rootStore) {
     this.rootStore = rootStore
   }
 
-  participants = observable([])
+  //participants = observable([])
+  @observable participants = []
 
   @action setParticipant(participant, index) {
     this.participants[index] = participant
@@ -60,22 +60,39 @@ export class ParticipantStore {
 
   getParticipants = flow(function*() {
     try {
-      const data = yield participantApi.getParticipants()
-      if (data) {
-        data.forEach((datum, index) => {
+      const results = yield participantApi.getParticipants()
+      if (results) {
+        results.data.forEach((datum, index) => {
           this.setParticipant(datum, index)
         })
       }
     } catch (error) {
       // TODO: Handle errors
+      //console.log(error)
     }
   })
+
+  filter(id, first, last) {
+    //Filter on ID first, then name. Return a Participant or null
+    const arr = toJS(this.participants)
+    if (typeof id !== "undefined" && id !== null) {
+      return arr.filter(x => x.pp_id === id)
+    } else if (
+      typeof first !== "undefined" &&
+      first !== null &&
+      typeof last !== "undefined" &&
+      last !== null
+    ) {
+      return arr.filter(x => x.first_name === first && x.last_name === last)
+    } else {
+      return null
+    }
+  }
 }
 
-// uncomment this line to have the store on the dom and testable
-// var store = (window.store = new ParticipantStore())
+let participantStore = (window.participantStore = new ParticipantStore())
+export default participantStore
 
-export const ParticipantStoreContext = createContext(new ParticipantStore())
 ```
 Because I know that the `Participants` component will have mutable data in it, I started by importing some bits of Mobx that I will need to easily handle changes to state.  
 
