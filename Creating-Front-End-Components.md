@@ -2,23 +2,40 @@ This document is outlining the process of creating a React component and hooking
 
 ## Step one -  Create the Component
 
-```import React, { useContext } from "react"
-import { participantStoreContext } from "../stores/ParticipantStore"
-import { observer } from "mobx-react-lite"
+```import React from "react"
+import { observer } from "mobx-react"
+import participantStore from "../stores/ParticipantStore"
 
-const Participants = () => {
-  const participants = useContext(participantStoreContext)
+export default
+@observer
+class Participant extends React.Component {
+  constructor(props) {
+    super(props)
+    this.store = participantStore
+    this.store.getParticipants()
+  }
 
-  return (
-    <div className="participants">
-      {participants.map(participant => (
-        <li key={participant}>{participant}</li>
-      ))}
-    </div>
-  )
-})
-
-export default Participants
+  render() {
+    const store = participantStore
+    return (
+      <div>
+        <p>Participants</p>
+        <div className="participants">
+          {store.participants.map((participant, index) => (
+            <p key={index}>
+              {participant.first_name} {participant.last_name}
+              {participant.pp_id}
+            </p>
+          ))}
+        </div>
+        <div>
+          <p>Participant Search by ID</p>
+          <p>{this.store.filter("T9FN3", null, null).first_name}</p>
+        </div>
+      </div>
+    )
+  }
+}
 ```
 Here is a React **simple component** (i.e. a React component thats a function as opposed to a class) that I called Participants.  It uses React's [Context API](https://reactjs.org/docs/context.html).  The Context API is helpful in passing data around thru many nested components without having to explicitly set the props value all over the place.  in creating simple CRUD (create, read, update, and delete) functionality, which is helpful for interacting with our database.  This is done with the `participantStoreContext` from the file `../stores/ParticipantStore`.  
 
