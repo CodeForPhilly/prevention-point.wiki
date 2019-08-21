@@ -94,11 +94,7 @@ let participantStore = (window.participantStore = new ParticipantStore())
 export default participantStore
 
 ```
-Because I know that the `Participants` component will have mutable data in it, I started by importing some bits of Mobx that I will need to easily handle changes to state.  
-
-Because I also know that the participant data could potentially be used by other components, I also import `createContext` from React.  The [Context API](https://reactjs.org/docs/context.html) of React is useful in that it allows us to share state across multiple components without techniques like lifting state up or prop-drilling.  It is using [React Hooks](https://reactjs.org/docs/hooks-overview.html#state-hook) to do so.  Hooks provide an easy way to pass data around our application ([here](https://medium.com/@dan_abramov/making-sense-of-react-hooks-fdbde8803889) is a link I found helpful about why hooks were added to React).  
-
-Because I also know that I need to connect to the backend database, I imported an api file that I create in step 3.
+Because I know that the `Participants` component will have mutable data in it, I started by importing some bits of Mobx that I will need to easily handle changes to state.  And because I also know that I need to connect to the backend database, I imported an api file that I create in step 3.
 
 ### Step Three - Create the API File
 Heres the ParticipantAPI file:
