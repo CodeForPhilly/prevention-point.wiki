@@ -37,9 +37,7 @@ class Participant extends React.Component {
   }
 }
 ```
-Here is a React **simple component** (i.e. a React component thats a function as opposed to a class) that I called Participants.  It uses React's [Context API](https://reactjs.org/docs/context.html).  The Context API is helpful in passing data around thru many nested components without having to explicitly set the props value all over the place.  in creating simple CRUD (create, read, update, and delete) functionality, which is helpful for interacting with our database.  This is done with the `participantStoreContext` from the file `../stores/ParticipantStore`.  
-
-It also brings with it the use of [React hooks](https://www.taniarascia.com/crud-app-in-react-with-hooks/).  Simply put hooks expose some additional functionality to our simple component and simplify what we want to do:   
+Here is a React **class component** that I called Participants.  Things of note: we are using Mobx to deal with state changes and the `store` concept.  State is any component data that is mutable/changable.  Mobx provides us with a very easy library of functions that will help monitor those changes.  We use the `store` concept as a place for all of our state-ly (mutable) data, from the file `../stores/ParticipantStore`.  As you can see in the component's constructor we are bringing in the store, and calling the `getParticipants` method in order to get a list of participants.  We then put those participants into the html of the component. 
 
 ## Step Two -  Create State
 Does your compoent have **state**?  A way to answer this question is to ask if your component has mutable/changable data on it, or does your component have a need to interact with the database?  If not, you can skip to step 6, which is adding your component to the router.  If so, you will need to add a place to store that data.  For that, we use the concept of `stores`.  Here is an example of what needs to be done with stateful components:
