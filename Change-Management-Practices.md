@@ -14,13 +14,15 @@ To ensure that the branch is consistent with the working environment, the develo
 
 `git push origin <branch name>`
 
-### Develop Branch
-The develop branch is the the working branch for all individuals.  
-#### Creating New Branch from Develop
-When a developer starts a new issue, they will do a `git fetch`, then checkout develop (`git checkout develop`).  They then need to ensure that their code base is consistent with develop by running `git pull --rebase origin develop` and merge develop into their repo `git merge develop`. 
+### Feature Branch
+The develop branch is the the working branch for the feature.  
+#### Creating New Branch from Feature
+When a developer starts a new issue, they will do a `git fetch`, then checkout feature branch (`git checkout <feature-branch>`).  They then need to ensure that the feature branch's code base is consistent with master by running `git pull --rebase origin master` and merge master into their repo `git merge master`. 
 #### Maintaining Individual Branch
-It is possible that changes can be made to develop as the developer is working on their individual branch.  Before generating a PR, developers need to fetch changes to develop `git fetch`, ensure that the rest of their repo is consistent with develop (`git pull --rebase origin develop`) and then merge the develop changes to their branch `git merge develop`. 
+It is possible that changes can be made to the feature branch as the developer is working on their individual branch.  Before generating a PR, developers need to fetch changes to the feature branch `git fetch`, ensure that the rest of their repo is consistent with the feature branch (`git pull --rebase origin <feature-branch>`) and then merge the develop changes to their branch `git merge <feature-branch>`. 
 
 ### Master Branch
 The master branch is the deploy-able copy of the project. Once enough work has been vetted and added to the develop branch, the develop branch is merged with the master branch.  
 
+## Pull Requests
+Once an issue is completed, the developer creates a PR with the issue number and description as the title.  They assign at least one other developer from the same group (front end or back end) to check the PR.  Code must pass any QA tests to be merged with the feature branch.  The technical architect will merge feature branches with master. 
