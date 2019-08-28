@@ -9,7 +9,7 @@ The first and foremost thing to do when joining this project is to figure out wh
 When coming on to a new Prevention Point project, the best place to start is by reviewing any onboarding material. Common places to find onboarding material for this project include:
 
 - README.md
-- CONTRIBUTING.md
+- [Google Drive](https://drive.google.com/open?id=1wIVM8ZZOVGA8uxEuVnRTM-NaVCOS3vcn)
 - this wiki
 
 These locations often include information on how to get up and running with a development environment, common workflow practices, locations of issue trackers, wikis, documentation, etc, and other information which may be necessary in order to make contributions to the Prevention Point project.
