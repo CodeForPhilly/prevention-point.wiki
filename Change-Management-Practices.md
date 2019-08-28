@@ -2,7 +2,7 @@
 Developers need to be working on a similar code base to avoid merge conflicts between their branch and the master branch. To ensure that this doesn't happen, we adhere to the following practices.
 
 ### Individual Branch 
-When an individual is working on an issue, their branch will contain changes relevant to that issue (and that issue alone).  When the developer is done with that issue, they will create a pull request to merge that branch to the feature branch. To create a new branch, the developer starts with the most current version of the feature branch (`git fetch && git checkout develop && git pull --rebase origin <feature-branch>`), then checks out a new branch `git checkout -b <branch name>`.  Individual branches should only be created off of the feature branch. 
+When an individual is working on an issue, their branch will contain changes relevant to that issue (and that issue alone).  When the developer is done with that issue, they will create a pull request to merge that branch to the feature branch. To create a new branch, the developer starts with the most current version of the feature branch (`git fetch && git checkout <feature-branch> && git pull --rebase origin <feature-branch>`), then checks out a new branch `git checkout -b <branch name>`.  Individual branches should only be created off of the feature branch. 
 
 To ensure that the branch is consistent with the working environment, the developer checks the status of their working branch with their git branch by running `git status`. Developers should commit changes to their branch once they are made. 
 #### Committing to the Individual Branch
