@@ -2,7 +2,7 @@
 
 #### In a nutshell
 
-The first and foremost thing to do when joining this project is to figure out what needs to be done for the Prevention Point project at the present time. Identifying what tasks need to be accomplished is the best way to identify how to have an immediate and helpful impact on this project as a contributor.
+The first and foremost thing to do when joining this project is to figure out what needs to be done at the present time. Identifying what tasks need to be accomplished is the best way to identify how to have an immediate and helpful impact on this project as a contributor.
 
 #### Reviewing onboarding material
 
@@ -10,7 +10,7 @@ When coming on to a new Prevention Point project, the best place to start is by 
 
 - README.md
 - CONTRIBUTING.md
-- Prevention Point project wiki
+- this wiki
 
 These locations often include information on how to get up and running with a development environment, common workflow practices, locations of issue trackers, wikis, documentation, etc, and other information which may be necessary in order to make contributions to the Prevention Point project.
 
