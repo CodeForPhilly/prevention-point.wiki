@@ -17,7 +17,7 @@ To ensure that the branch is consistent with the working environment, the develo
 ### Feature Branch
 The develop branch is the the working branch for the feature.  
 #### Creating New Branch from Feature
-When a developer starts a new issue, they will do a `git fetch`, then checkout feature branch (`git checkout <feature-branch>`).  They then need to ensure that the feature branch's code base is consistent with master by running `git pull --rebase origin master` and merge master into their repo `git merge master`. 
+When a developer starts a new issue, they will do a `git fetch`, then checkout feature branch (`git checkout <feature-branch>`).  They then need to ensure that the feature branch's code base is consistent with master by running `git pull --rebase origin master`.
 #### Maintaining Individual Branch
 It is possible that changes can be made to the feature branch as the developer is working on their individual branch.  Before generating a PR, developers need to fetch changes to the feature branch `git fetch`, ensure that the rest of their repo is consistent with the feature branch (`git pull --rebase origin <feature-branch>`) and then merge the develop changes to their branch `git merge <feature-branch>`. 
 
