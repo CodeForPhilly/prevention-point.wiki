@@ -18,7 +18,7 @@ Prevention Point provides services to promote health, empowerment and safety for
 Code Philly has a group of talented software professional who are willing to volunteer their time to make a difference in the community.  This alleviates the stress of funding an internal software team
 
 # How will we measure success? What are the most important goals?
-* Adoption of our program for PPP's General Services
+* Adoption of our SaaS app for PPP's General Services
 * Prevention Point no longer needs separate systems for general service programming
 * Positive Qualitative feedback from Front Desk Employees
 * Positive Qualitative feedback from non-Front Desk Employees
