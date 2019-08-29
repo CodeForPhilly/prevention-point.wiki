@@ -2,7 +2,7 @@
 
 ## Problem
 
-Prevention Point provides services to promote health, empowerment and safety for communities affected by drug use and poverty. They operate 12 different services across 4 locations and are funded by over 25 city, state, and federal sources. Today, they collect and store participant data in multiple, disparate excel workbooks on a MS Cloud instance. This creates several key problems:
+Prevention Point provides services to promote health, empowerment and safety for communities affected by drug use and poverty. They operate over a dozen services across multiple locations and are funded by over 25 city, state, and federal sources. Today, they collect and store participant data on paper forms, partner systems, and excel workbooks stored on a MS Cloud instance. This creates several key problems:
 * Inefficient resource allocation
   * Due to disparate systems, 33 - 50% of staff time is being used for data entry and reporting purposes, rather than direct service
 * Poorly serving participants
@@ -18,11 +18,11 @@ Prevention Point provides services to promote health, empowerment and safety for
 Code Philly has a group of talented software professional who are willing to volunteer their time to make a difference in the community.  This alleviates the stress of funding an internal software team
 
 # How will we measure success? What are the most important goals?
-* Adoption of our program across all 4 prevention point locations
-* Prevention point has stopped using disparate Excel spreadsheets
+* Adoption of our program for PPP's General Services
+* Prevention Point no longer needs separate systems for general service programming
 * Positive Qualitative feedback from Front Desk Employees
 * Positive Qualitative feedback from non-Front Desk Employees
-* Positive Qualitative feedback from Elby - program coordinator
+* Positive Qualitative feedback from PPP Leadership
 
 # In-Scope
 
@@ -45,7 +45,7 @@ A single program where Prevention Point can input participant information, manag
   * Ability to see scheduled appointments for each day
   * Ability to easily port scheduled appointments into the queue for that day
 * Provider Data Ingestion
-  * Ability to access participant data for any program
+  * Ability to access participant data for any general services program
   * Ability to access all program forms from one location
   * Ability to input form data for all programs 
 
