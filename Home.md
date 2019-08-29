@@ -42,7 +42,7 @@ Investing time in helping to make this project happen means that you are part of
 
 ## Being a good citizen as a technical contributor
 
-As a technical contributor, it is important to abide by the contribution guidelines of the Prevention Point project. There are some general guidelines as well which will improve the quality of contributions to any Prevention Point project, and make the contributions more easily digestible by teammates.  These guidelines are highlighted in this wiki under “[Change Management Practices](https://github.com/CodeForPhilly/prevention-point/wiki/Change-Management-Practices)”.
+As a technical contributor, it is important to abide by the contribution guidelines of the Prevention Point project. There are some general guidelines as well which will improve the quality of contributions to any  project, and make the contributions more easily digestible by teammates.  These guidelines are highlighted in this wiki under “[Change Management Practices](https://github.com/CodeForPhilly/prevention-point/wiki/Change-Management-Practices)”.
 
 #### Atomic commits and PRs
 
