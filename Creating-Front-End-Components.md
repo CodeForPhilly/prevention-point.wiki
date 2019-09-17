@@ -1,6 +1,6 @@
 This document outlines the process of creating a React component and hooking it up to the backend.  Our front end is comprised of React components, some of which are used many times throughout the app, for example the navigation bar up top is a component that is generally on each url, a button component will also be used several times over.  Some components we use came pre made from Material-UI, making it easier for us to create the UI quickly thru leveraging other's code.  Other components we need to build because they need to be a little more complex and specific to our use case; for example they maybe need to throw data around the UI or send requests back to our API.  If you are familiar with React, you may recognize this concept as `state` in React; simply put the state is the mutable data of a component along with how that mutable data is managed.  It is different from props on a component which are generally the unmutable data of the component, the things that define that component, if you will.  Generally if you are creating a component that needs to pass around data, you will need to create what is known as a "stateful" component, one that has a way to manage the state.  We have chosen to use React Hooks and Mobx for our state management.  Each stateful component you create will need a corresponding store for storing state based information, and perhaps a corresponding api file for making api requests, and maybe their own style sheet.  A stateful component, like all components can have a bunch of smaller stateless (or statefull) components within, like Material-UI buttons and table columns etc.  For these instructions, I will be creating a component called the Participants Component.
 
-## Step one -  Creating a Component
+## Step 1 -  Creating a Component
 
 Lets say we need a component to display all the participants from the database, lets call it the participants component.  The Participants component in its most basic form looks like this:
 
@@ -173,7 +173,7 @@ Here we are using React's JSX `map` method to iterate over the values of the `pa
 
 On the final line of the Participants component we export the Component itself.
 
-## Step Two -  Managing Your Component's State
+## Step 2 -  Managing Your Component's State
 Does your component have **state**?  A way to answer this question is to ask if your component has mutable/changable data on it, or does your component have a need to interact with the database?  If no, you can skip to the step on adding your component to the router.  If yes, you will need to add a place to store that data, and for that we use the concept of `[stores](https://mobx.js.org/best/store.html)`.  To follow our example of the Participants component, we definitely need state because we update our participants in this component.  So we need to do a few things.  First we need to create a corresponding store file to store mutable data and ways to change said data called `ParticipantStore`; these files should be created in the `src/stores` folder.  And second we need to add that store to our `RootStore`, also found in the stores folder.
 
 The `RootStore` looks like this: 
@@ -232,21 +232,25 @@ export const ParticipantStoreContext = createContext(new ParticipantStore())
 So first we start by importing some functionality from `mobx` dependency which will make it easier to handle state changes.  Then I imported `createContext` from React (which honestly may not be necessary since the root store is already on a global context and this store is in the root store).  And, I imported the api from the api file.  
 
 In the ParticipantsStore we start with a constructor method
-```constructor(rootStore) {
-    this.rootStore = rootStore
-  }```
+```
+constructor(rootStore) {
+  this.rootStore = rootStore
+}
+```
 The `rootStore` is global, as we know from looking at it; so we pass it in to the constructor method and set it as the rootStore of this `ParticipantStore` class.
 
 If we look down at the decorate function below the ParticipantStore, we see this:
-```decorate(ParticipantStore, {
+```
+decorate(ParticipantStore, {
   participants: observable,
   setParticipants: action,
-})```
+})
+```
 What this is saying is that in the ParticipantStore, we want to add the `observable` mobx decorator to the `particpants` variable, and the `action` mobx decorator to the `setParticipants` function.  (We do it this way because the es linters hates adding them directly like `@observable participants = []`.)
 
 So back in the `ParticipantStore`, we have the observable `participants` array where we want to store our participants.  We marked it as `observable` meaning that  a `setParticipants` method and a `getParticipants` generator function (ES6 feature `function*` & `yield`)
 
-### Step Three - Create the API File
+### Step 3 - Create the API File
 Heres the ParticipantAPI file:
 ```import apisauce from "apisauce"
 import createAuthRefreshInterceptor from "axios-auth-refresh"
@@ -278,7 +282,7 @@ All it is doing right now is creating a request to get all the participants from
 
 now that we have added our participant store.  The root store is already provided to the App, so all of our stores in the Root Store, are automatically usable on the DOM.
 
-## Step Five - testing
+## Step 4 - testing
 Testing is not really needed, although I think its a good idea to see if you are actually on the right track here.  You may have noticed in the Participants Store the 2 lines that say this:
 `// uncomment this line to have the store on the dom and testable
 // var store = (window.store = new ParticipantStore())`
@@ -286,7 +290,7 @@ If you uncomment the var store line, you can now use `store` in your browser's d
 
 I also would suggest using Postman, its a helpful tool for creating the API requests without having to worry about all this other stuff first.
 
-## Step Six - Routing to the right URLs
+## Step 5 - Routing to the right URLs
 The next step is getting the components on the right urls of the App.  Now that we have the store and api up and running, lets display our component.  The `src/routes` folder is where we will do this work.  In the index.js file we can add our private route to the Router like so: 
 ```import React from "react"
 import Navbar from "../components/Navbar"
@@ -313,6 +317,6 @@ We added the line:
 `<PrivateRoute exact path="/participants" component={Participants} />`
 we marked it as a private route since it displays data that a user with credentials needs access to.  If you look at the PrivateRoute.js file, you will see what I mean, it takes you back to the login screen if not authenticated.  Now if you go to your browser and go to the `/participants` url you should see your component.
 
-## Step Seven - Styling and Displaying your Data
+## Step 6 - Styling and Displaying your Data
 This section is currently a work in progress and I will be completing it soon...
 Here is where we can now start using Material-UI react components and or whatever styling components we want to build out how the data is displaying on the front end for the user.
