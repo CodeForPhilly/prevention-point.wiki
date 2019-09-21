@@ -21,6 +21,7 @@ You have to install pipenv, the version of Python, and perhaps pyenv:
 > Automatically install required Pythons, if pyenv is available. 
 
 # How do you use pipenv?
+
 Go to the project root file, then:
 * Enter ****pipenv shell****. This opens an existing virtual environment using the Pipfile if it exists, or creates a new one.  Do your python development inside this shell.
 * If you need to install a python package, do it inside the shell using ****pipenv install your_package****.  The Pipfile is automatically updated.
@@ -28,6 +29,7 @@ Go to the project root file, then:
 * Enter ****pipenv sync**** to update the virtual environment.
  
 #What if something goes wrong?
+
 Ah. This has happened to the author, too. Try this:
 * Make sure you haven't created a pipenv inside a pipenv.  There should be a Pipfile at the root, but not inside.  If there is one, remove it.
 * Exit the shell at the project root and try ****pipenv lock --clear****
