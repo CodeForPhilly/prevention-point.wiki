@@ -1,6 +1,6 @@
 # War of the worlds
 
-We are using pipenv to manage virtual environments within the Python world. The details are here https://github.com/pyenv/pyenv#homebrew-on-macos. There are several interaction environments on your computer, which can be confusing:
+We are using pipenv to manage virtual environments within the Python world. The details are here https://github.com/pyenv/pyenv#homebrew-on-macos. There are several interacting environments on your computer, which can be confusing:
 * The operating system.  You install into this environment using <brew install your-package> or <apt install your-package>. This is the process you use to install pipenv on your system, as well as the Python language itself.  More about that below.
 * Docker and docker-compose.  We are isolating the postgres database inside its own environment using docker. Were you to have installed postgres independently on your system, e.g. using <brew install postgresql>, then there would be two different versions of postgres and the app might connect the the wrong one.  This has happened to the author.
 * The python environment, including Django and Django Rest Framework.  This is where the code written in Python goes and where pipenv comes into the picture.
