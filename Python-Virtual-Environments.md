@@ -8,7 +8,7 @@ We are using pipenv to manage virtual environments within the Python world. The 
 
 # What pipenv does
 
-Pipenv creates an isolated Python environment on your computer, automatically downloading the required Python packages:  
+Pipenv creates an isolated Python environment on your computer, automatically downloading the required Python packages. There are lots of competing packages that so parts of this: pip, virtual environment, virtual environment wrapper, Anaconda.  We can hope pipenv is the one package manager and virtual environment to rule them all!
 * It keeps track of your dependencies in the Pipfile and Pipfile.lock. 
 * When you are in the environment, it sees the packages for that environment.  So if you've set up the environment for Python 3.7 but your system version is Python 2.7, inside the pipenv if you enter ****python****, it loads Python 3.7
 
