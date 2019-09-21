@@ -17,7 +17,7 @@ Pipenv creates an isolated Python environment on your computer, automatically do
 You have to install pipenv, the version of Python, and perhaps pyenv:
 * Install pipenv, e.g ****brew install pipenv****
 * Install the python language, e.g. ****brew install python****
-*You might want to install pyenv, e.g. ****brew install pyenv****.  This lets pipenv install the correct version of Python for you.  If you have been specifying python3.7 in the Pipfile, and you then want to update to version 3.8, pyenv does this for you. It works with pipenv, rather than conflicting with it.  From the pipenv documentation: 
+* You might want to install pyenv, e.g. ****brew install pyenv****.  This lets pipenv install the correct version of Python for you.  If you have been specifying python3.7 in the Pipfile, and you then want to update to version 3.8, pyenv does this for you. It works with pipenv, rather than conflicting with it.  From the pipenv documentation: 
 __Automatically install required Pythons, if pyenv is available__. 
 
 # How do you use pipenv?
