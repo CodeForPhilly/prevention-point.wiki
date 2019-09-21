@@ -10,7 +10,7 @@ We are using pipenv to manage virtual environments within the Python world. The 
 
 Pipenv creates an isolated Python environment on your computer, automatically downloading the required Python packages:  
 * It keeps track of your dependencies in the Pipfile and Pipfile.lock. 
-* When you are in the environment, it sees the packages for that environment.  So if you've set up the environment for Python 3.7 but your system version is Python 2.7, inside the pipenv if you enter <python>, it loads Python 3.7
+* When you are in the environment, it sees the packages for that environment.  So if you've set up the environment for Python 3.7 but your system version is Python 2.7, inside the pipenv if you enter ****python****, it loads Python 3.7
 
 # How do you install pipenv?
 
