@@ -1,1 +1,0 @@
-We are using pipenv to manage virtual environments within the Python world.
