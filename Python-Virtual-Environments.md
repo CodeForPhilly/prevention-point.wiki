@@ -23,7 +23,7 @@ You have to install pipenv, the version of Python, and perhaps pyenv:
 # How do you use pipenv?
 Go to the project root file, then:
 * Enter ****pipenv shell****. This opens an existing virtual environment using the Pipfile if it exists, or creates a new one.  Do your python development inside this shell.
-* If you need to install a python package, do it inside the sell using ****pipenv install your_package****.  The Pipfile is automatically updated.
+* If you need to install a python package, do it inside the shell using ****pipenv install your_package****.  The Pipfile is automatically updated.
 * Enter ****exit**** to leave the shell.
 * Enter ****pipenv sync**** to update the virtual environment.
  
