@@ -28,7 +28,7 @@ Go to the project root file, then:
 * Enter ****exit**** to leave the shell.
 * Enter ****pipenv sync**** to update the virtual environment.
  
-#What if something goes wrong?
+# What if something goes wrong?
 
 Ah. This has happened to the author, too. Try this:
 * Make sure you haven't created a pipenv inside a pipenv.  There should be a Pipfile at the root, but not inside.  If there is one, remove it.
