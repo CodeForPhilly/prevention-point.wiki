@@ -18,12 +18,12 @@ You have to install pipenv, the version of Python, and perhaps pyenv:
 * Install pipenv, e.g ****brew install pipenv****
 * Install the python language, e.g. ****brew install python****
 * You might want to install pyenv, e.g. ****brew install pyenv****.  This lets pipenv install the correct version of Python for you.  If you have been specifying python3.7 in the Pipfile, and you then want to update to version 3.8, pyenv does this for you. It works with pipenv, rather than conflicting with it.  From the pipenv documentation: 
-__Automatically install required Pythons, if pyenv is available__. 
+> Automatically install required Pythons, if pyenv is available. 
 
 # How do you use pipenv?
 Go to the project root file, then:
 * Enter ****pipenv shell****. This opens an existing virtual environment using the Pipfile if it exists, or creates a new one.  Do your python development inside this shell.
-* If you need to install a python package, do it inside the sell using pipenv install.  The Pipfile is automatically updated.
+* If you need to install a python package, do it inside the sell using ****pipenv install your_package****.  The Pipfile is automatically updated.
 * Enter ****exit**** to leave the shell.
 * Enter ****pipenv sync**** to update the virtual environment.
  
