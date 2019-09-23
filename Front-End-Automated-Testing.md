@@ -132,3 +132,6 @@ https://medium.com/@acesmndr/testing-react-functional-components-with-hooks-usin
 https://blog.usejournal.com/testing-with-jest-and-enzyme-in-react-part-3-best-practices-when-testing-with-jest-and-enzyme-ae3fe0c39d06
 https://semaphoreci.com/community/tutorials/how-to-test-react-and-mobx-with-jest
 https://www.freecodecamp.org/news/testing-react-hooks/
+
+## On Running Tests
+To run the front end test suite, simply run `yarn test`
