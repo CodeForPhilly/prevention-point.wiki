@@ -7,8 +7,10 @@ Jest -> https://jestjs.io/en/
 Enzyme -> https://airbnb.io/enzyme/docs/api/
 React Testing library -> https://github.com/testing-library/react-testing-library
 
+Make sure you have all these dependencies by pulling the latest master and running `yarn dev`.
+
 ## On Writing Test Cases
-Your tests should have Unit tests and Integration tests.  
+Your tests should have Unit tests and Integration tests.  Tests reside in the frontend/Tests folder and are generally one test file per component, however, if you are writing more complex tests that may not be the case.
 
 What to test for unit tests?  We want to test ui pieces and component props.  Jest and Enzyme are good for that.  Heres an example of a unit test:
 
