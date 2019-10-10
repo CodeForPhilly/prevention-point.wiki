@@ -22,4 +22,8 @@ A request comes through and matches with a specific endpoint path, as registered
 
 If the user belongs to the correct group related to their request, The view handles the request by querying the database, filtering as necessary, and passing the queryset to the serializer to be properly transformed from queryset class to data that can be turned into JSON. Lastly, the view returns the response, where the front end can accept the response and display it
 
- 
+## Want to learn More?
+A great place to keep learning are both the Django and Django Rest Framework tutorials. They each take a couple of hours, but are both highly regarded and are comprehensive introductions to the robust tools that they are. I have barely scratched the surface here in my description, and I find new useful methods in the documentation all the time!
+
+[Django Tutorial](https://docs.djangoproject.com/en/2.2/intro/tutorial01/)
+[Django Rest Framework Tutorial](https://www.django-rest-framework.org/tutorial/1-serialization/)
