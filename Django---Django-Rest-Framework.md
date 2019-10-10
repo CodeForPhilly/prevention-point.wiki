@@ -25,5 +25,5 @@ If the user belongs to the correct group related to their request, The view hand
 ## Want to learn More?
 A great place to keep learning are both the Django and Django Rest Framework tutorials. They each take a couple of hours, but are both highly regarded and are comprehensive introductions to the robust tools that they are. I have barely scratched the surface here in my description, and I find new useful methods in the documentation all the time!
 
-[Django Tutorial](https://docs.djangoproject.com/en/2.2/intro/tutorial01/)
-[Django Rest Framework Tutorial](https://www.django-rest-framework.org/tutorial/1-serialization/)
+- [Django Tutorial](https://docs.djangoproject.com/en/2.2/intro/tutorial01/)
+- [Django Rest Framework Tutorial](https://www.django-rest-framework.org/tutorial/1-serialization/)
