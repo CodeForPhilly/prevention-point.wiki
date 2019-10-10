@@ -1,4 +1,4 @@
-#How does the Server Work?
+# How does the Server Work?
 
 The server logic is written in python, with a PostgresQL Database, hosted in a docker container. The server uses two major frameworks/libraries: Django & Django Rest Framework.
 
