@@ -130,10 +130,13 @@ This has some `react-test-library` stuff in it so definitely look into those doc
 ## Resources
 Here are some helpful resources for testing functional/react hook based components as well as writing tests in general.
 
-https://medium.com/@acesmndr/testing-react-functional-components-with-hooks-using-enzyme-f732124d320a
-https://blog.usejournal.com/testing-with-jest-and-enzyme-in-react-part-3-best-practices-when-testing-with-jest-and-enzyme-ae3fe0c39d06
-https://semaphoreci.com/community/tutorials/how-to-test-react-and-mobx-with-jest
-https://www.freecodecamp.org/news/testing-react-hooks/
+[Testing React Function Components with Hooks using Enzyme](https://medium.com/@acesmndr/testing-react-functional-components-with-hooks-using-enzyme-f732124d320a)
+
+[Testing with Jest and Enzyme in React — Part 3 (Best Practices when testing with Jest and Enzyme)](https://blog.usejournal.com/testing-with-jest-and-enzyme-in-react-part-3-best-practices-when-testing-with-jest-and-enzyme-ae3fe0c39d06)
+
+[How to Test React and Mobx with Jest](https://semaphoreci.com/community/tutorials/how-to-test-react-and-mobx-with-jest)
+
+[Testing React Components: Complete Guide](https://www.freecodecamp.org/news/testing-react-hooks/)
 
 ## On Running Tests
 To run the front end test suite, simply run `yarn test`
