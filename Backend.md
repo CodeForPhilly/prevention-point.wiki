@@ -36,3 +36,7 @@ Django comes with an authentication system out of the box, which we leverage to 
 ## Database
 
 We currently use [PostgreSQL](https://www.postgresql.org/) to store our data, but Django can easily be pointed at a different supported database system and all of this backend code should work seamlessly. Supported database systems can be found [here](https://docs.djangoproject.com/en/2.2/ref/databases/).
+
+## Pipenv
+
+We manage our python dependencies using [pipenv](https://github.com/pypa/pipenv). This allows us to lock our dependencies to specific versions in order to replicate successful builds, preventing unintended dependency updates. Therefore, the exact versions of all of our dependencies can be found in [Pipfile.lock](https://github.com/CodeForPhilly/prevention-point/blob/master/Pipfile.lock), and they are managed in the [Pipfile](https://github.com/CodeForPhilly/prevention-point/blob/master/Pipfile).
