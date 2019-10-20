@@ -32,3 +32,7 @@ The view for each model is where we generally simply implement `ModelViewSet`, w
 ### Authentication
 
 Django comes with an authentication system out of the box, which we leverage to provide role-based authentication to our API endpoints. The documentation for Django's authentication system can be found [here](https://docs.djangoproject.com/en/2.2/topics/auth/).
+
+## Database
+
+We currently use [PostgreSQL](https://www.postgresql.org/) to store our data, but Django can easily be pointed at a different supported database system and all of this backend code should work seamlessly. Supported database systems can be found [here](https://docs.djangoproject.com/en/2.2/ref/databases/).
