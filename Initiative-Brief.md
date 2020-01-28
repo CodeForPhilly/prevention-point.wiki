@@ -36,11 +36,11 @@ A single program where Prevention Point can input participant information, manag
   * From any location and/or device
   * Ability to search for existing participants
 * Queue management
-  * Ability to mark when people are called
+  * Ability to mark when people leave without being seen
   * Ability to mark when people are seen
-  * If called, but not seen user should retain their spot in the queue
+  * Ability to manage incoming participants in a queue
   * Ability to prioritize participants based on urgency level
-    * Scale TBD
+    * Scale 1 - 5
 * **For STEP program ONLY** - participants can have scheduled appointments
   * Ability to see scheduled appointments for each day
   * Ability to easily port scheduled appointments into the queue for that day
