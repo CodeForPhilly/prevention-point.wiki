@@ -2,7 +2,7 @@
 
 For the next phase of the backend, being able to query the backend for medical data is the next hurdle. I want to make some tickets that are more manageable.
 
-this also does not include the permissions portion, but just data fetching. the permissions should be able to plug in
+this also does not include the permissions portion, but just data fetching. the permissions should be able to plug in as class decorators
 
  ### lets use UDS as an example:
 These would exist for each table or form related to a visit that is sensitive data
