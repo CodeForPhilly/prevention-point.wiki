@@ -1,4 +1,4 @@
-# Hi marieke
+# Querying medical data
 
 For the next phase of the backend, being able to query the backend for medical data is the next hurdle. I want to make some tickets that are more manageable.
 
