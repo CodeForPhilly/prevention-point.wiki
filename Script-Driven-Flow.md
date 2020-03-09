@@ -1,0 +1,1 @@
+We are using a [script driven flow](https://github.com/github/scripts-to-rule-them-all) to standardize the workflow and startup of the application.  
